@@ -1,0 +1,46 @@
+name: Bug Report
+description: Report a crash, API error, or unexpected behavior in PlayShip
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing PlayShip Public Beta. Never paste your Google Play Service Account JSON key or private credentials here.
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows (x64)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS Version
+      placeholder: e.g. macOS 15.2 / Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: app-version
+    attributes:
+      label: PlayShip Version
+      placeholder: e.g. v0.1.0-beta.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue and the steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized Error Message / Logs
+      description: Remove any package IDs, emails, or tokens before pasting.
+      render: text

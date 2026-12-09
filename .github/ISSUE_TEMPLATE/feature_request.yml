@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest a Play Console workflow, MCP tool, or improvement for PlayShip
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem does this solve?
+      description: Describe the pain point you hit in Google Play Console or PlayShip.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: How would you expect this to work inside PlayShip or via MCP?
+    validations:
+      required: true

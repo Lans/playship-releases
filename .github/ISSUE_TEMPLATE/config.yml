@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: PlayShip Website & Setup Guide
+    url: https://playship.kardlab.site
+    about: Download installers, Gatekeeper instructions, and Service Account setup
+  - name: Updates on X (@Lans_tt)
+    url: https://x.com/Lans_tt
+    about: Follow release announcements and beta progress
